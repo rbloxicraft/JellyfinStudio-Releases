@@ -1,4 +1,4 @@
-# JellyfinStudio
+# Jellyfin Realtime Upscaling and Rich Presence Discord for Windows and Linux
 
 Réglez Anime4K pendant la lecture et affichez votre film ou votre série sur Discord. JellyfinStudio est un module indépendant pour le lecteur de bureau Jellyfin avec mpv.
 

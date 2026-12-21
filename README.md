@@ -1,37 +1,40 @@
-# Jellyfin Realtime Upscaling and Rich Presence Discord for Windows and Linux
+# JellyfinStudio
 
-Réglez Anime4K pendant la lecture et affichez votre film ou votre série sur Discord. JellyfinStudio est un module indépendant pour le lecteur de bureau Jellyfin avec mpv.
+**English** · [Français](README.fr.md)
 
-## Télécharger
+Adjust [Anime4K](https://github.com/bloc97/Anime4K) while watching a video in the Jellyfin desktop player. Press **F8** to compare filters without restarting playback. Optionally show what you’re watching on Discord.
 
-| Système | Fichier | Lancement |
+## Download
+
+| Platform | Installer | Requirements |
 | --- | --- | --- |
-| Windows 10/11 x64 | **[Télécharger pour Windows](https://github.com/rbloxicraft/JellyfinStudio-Releases/releases/latest/download/JellyfinStudio-Windows-x64.exe)** | Double-cliquez sur le fichier puis choisissez **Installer**. |
-| Linux | **[Télécharger pour Linux](https://github.com/rbloxicraft/JellyfinStudio-Releases/releases/latest/download/JellyfinStudio-Linux.pyz)** | Dans le dossier du téléchargement, lancez `python3 JellyfinStudio-Linux.pyz` sans sudo. |
+| Windows 10/11 x64 | [Windows installer](https://github.com/rbloxicraft/JellyfinStudio-Releases/releases/latest/download/JellyfinStudio-Windows-x64.exe) | [Jellyfin Media Player 1.12.0](https://github.com/jellyfin/jellyfin-desktop/releases/tag/v1.12.0), .NET Framework 4.8 |
+| Linux | [Python package](https://github.com/rbloxicraft/JellyfinStudio-Releases/releases/latest/download/JellyfinStudio-Linux.pyz) | Python 3.9+, Tk and a player with mpv Lua support |
 
-Environ 3 Mo par fichier. Les 39 shaders Anime4K, les six profils et le catalogue local des affiches sont inclus. Aucune compilation nécessaire. [Vérifier les empreintes SHA-256](https://github.com/rbloxicraft/JellyfinStudio-Releases/releases/latest/download/SHA256SUMS.txt).
+[SHA-256 checksums](https://github.com/rbloxicraft/JellyfinStudio-Releases/releases/latest/download/SHA256SUMS.txt) · [Release history](https://github.com/rbloxicraft/JellyfinStudio-Releases/releases)
 
-## Premiers pas
+Both downloads include 39 shaders, six presets and a local poster index. The Windows installer is unsigned. The Jellyfin web client is unsupported.
 
-1. Installez le lecteur de bureau, ouvrez-le une fois, puis quittez-le avant de lancer l’installateur. Le module ne fonctionne pas dans un navigateur.
-2. **Windows** — La cible est [Jellyfin Media Player 1.12.0](https://github.com/jellyfin/jellyfin-desktop/releases/tag/v1.12.0) x64, avec .NET Framework 4.8. L’installateur n’est pas signé. Windows peut donc afficher un avertissement.
-3. **Linux** — Utilisez Python 3.9 ou plus récent avec Tk. Le paquet s’appelle `python3-tk` sous Ubuntu et Debian, ou `python3-tkinter` sous Fedora. Choisissez le profil du lecteur dans l’installateur. Lancez **JellyfinStudio** dans le menu des applications, puis le lecteur. Avec Flatpak, exécutez le panneau sur l’hôte.
-4. Appuyez sur **F8** pour afficher les réglages. Si votre lecteur Linux intercepte la touche, ouvrez à nouveau **JellyfinStudio** depuis le menu des applications.
+## First playback
 
-Le mode B haute qualité est utilisé sur une configuration vierge. Le mode rapide réduit la charge graphique. Les réglages sont enregistrés automatiquement. Les fichiers de configuration et shaders préexistants sont conservés. Pour désinstaller, quittez le lecteur et le panneau, puis relancez le même installateur.
+1. Open the desktop player once, then quit it.
+2. **Windows** — Run the installer and select **Installer**. **Linux** — Install `python3-tk` on Debian/Ubuntu or `python3-tkinter` on Fedora. Run `python3 JellyfinStudio-Linux.pyz` without sudo and select your player profile.
+3. On Linux, launch **JellyfinStudio** from the applications menu before opening the player. For Flatpak, run the panel on the host.
+4. Play a video and press **F8**. Start with high-quality B and switch to the fast preset if playback stutters. If Linux captures F8, reopen the panel from the applications menu.
 
-## Discord facultatif
+Settings save automatically. To uninstall, close the player and panel, then run the same installer again.
 
-Le partage est **désactivé par défaut**. Activez-le dans le panneau pour afficher le titre, la saison, l’épisode, l’affiche et la progression selon les métadonnées disponibles. L’option **Masquer le titre et l’affiche** conserve la progression. Si Discord affiche aussi « Joue à Jellyfin », désactivez la détection du lecteur dans **Paramètres utilisateur → Jeux enregistrés**.
+## Discord and privacy
 
-Quand vous activez le partage complet, le module utilise la session du lecteur en mémoire pour consulter les métadonnées sur votre serveur. Discord reçoit les informations à afficher et des liens publics d’illustration. Le module ne lui transmet ni l’adresse ni le jeton du serveur. Aucun compte n’est fourni avec ces fichiers.
+Sharing starts **off**. Full sharing uses the player session in memory to retrieve metadata. Discord receives display details and public artwork links. Your server address and token stay out of the Discord payload. Select **Masquer le titre et l’affiche** to share progress without the title or artwork.
 
-## Compatibilité et crédits
+If two activities appear, disable Jellyfin detection in Discord’s **Registered Games** settings.
 
-Tests sur Windows x64 et sur Ubuntu 24.04 avec mpv, Tk et un serveur Discord simulé. Le fonctionnement dépend de la prise en charge des scripts Lua par le lecteur. Les variantes Flatpak et les versions récentes de Jellyfin Desktop n’ont pas toutes été validées.
+## Compatibility and credits
 
-- [Anime4K](https://github.com/bloc97/Anime4K) de bloc97, licence MIT.
-- Index local dérivé d’[Anime Offline Database](https://github.com/manami-project/anime-offline-database), ODbL 1.0 et DbCL 1.0. Les licences et l’index lisible sont fournis avec le module.
-- Illustrations distantes selon disponibilité via AniList, MetaHub, MyAnimeList et TVmaze. Badges Google Material Design Icons et logo Dashboard Icons. Identifiant d’application de [Jellyfin RPC](https://github.com/JustRadical/jellyfin-rpc).
+Tested on Windows x64 and Ubuntu 24.04 with a simulated Discord service. Support varies across Flatpak builds and newer Jellyfin Desktop versions.
 
-Ce projet n’est affilié ni à Jellyfin ni à Discord.
+- Anime4K by bloc97 (MIT). Poster index derived from [Anime Offline Database](https://github.com/manami-project/anime-offline-database) (ODbL 1.0 and DbCL 1.0). Licenses and a readable index are bundled.
+- Artwork via AniList, MetaHub, MyAnimeList and TVmaze. Icons from Google Material Design Icons and Dashboard Icons. Application ID from [Jellyfin RPC](https://github.com/JustRadical/jellyfin-rpc).
+
+Independent project unaffiliated with Jellyfin or Discord.

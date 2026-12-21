@@ -15,7 +15,7 @@ Appuyez sur **F8** pendant la lecture pour comparer les filtres sans relancer la
 
 Environ 3 Mo par fichier. Les 39 shaders Anime4K, les six profils et le catalogue local des affiches sont inclus. Aucune compilation nécessaire. [Vérifier les empreintes SHA-256](https://github.com/rbloxicraft/JellyfinStudio-Releases/releases/latest/download/SHA256SUMS.txt).
 
-[Code source](https://github.com/rbloxicraft/JellyfinStudio) · [Notes de version](https://github.com/rbloxicraft/JellyfinStudio-Releases/releases/latest)
+[Notes de version](https://github.com/rbloxicraft/JellyfinStudio-Releases/releases/latest)
 
 ## Première lecture
 
@@ -26,7 +26,7 @@ Environ 3 Mo par fichier. Les 39 shaders Anime4K, les six profils et le catalogu
 
 | Windows | Linux |
 | :---: | :---: |
-| ![Panneau Windows](https://raw.githubusercontent.com/rbloxicraft/JellyfinStudio/main/docs/panel.png) | ![Panneau Linux](https://raw.githubusercontent.com/rbloxicraft/JellyfinStudio/main/docs/panel-linux.png) |
+| ![Panneau Windows](docs/panel.png) | ![Panneau Linux](docs/panel-linux.png) |
 
 Le mode B haute qualité est utilisé sur une configuration vierge. Le mode rapide réduit la charge graphique. Les réglages sont enregistrés automatiquement. Les fichiers de configuration et shaders préexistants sont conservés. Pour désinstaller, quittez le lecteur et le panneau, puis relancez le même installateur.
 

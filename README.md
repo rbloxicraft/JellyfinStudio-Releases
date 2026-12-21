@@ -11,7 +11,7 @@ Adjust [Anime4K](https://github.com/bloc97/Anime4K) while watching a video in th
 | Windows 10/11 x64 | [Windows installer](https://github.com/rbloxicraft/JellyfinStudio-Releases/releases/latest/download/JellyfinStudio-Windows-x64.exe) | [Jellyfin Media Player 1.12.0](https://github.com/jellyfin/jellyfin-desktop/releases/tag/v1.12.0), .NET Framework 4.8 |
 | Linux | [Python package](https://github.com/rbloxicraft/JellyfinStudio-Releases/releases/latest/download/JellyfinStudio-Linux.pyz) | Python 3.9+, Tk and a player with mpv Lua support |
 
-[SHA-256 checksums](https://github.com/rbloxicraft/JellyfinStudio-Releases/releases/latest/download/SHA256SUMS.txt) · [Release history](https://github.com/rbloxicraft/JellyfinStudio-Releases/releases) · [Source code](https://github.com/rbloxicraft/JellyfinStudio)
+[SHA-256 checksums](https://github.com/rbloxicraft/JellyfinStudio-Releases/releases/latest/download/SHA256SUMS.txt) · [Release history](https://github.com/rbloxicraft/JellyfinStudio-Releases/releases)
 
 Both downloads include 39 shaders, six presets and a local poster index. The Windows installer is unsigned. The Jellyfin web client is unsupported.
 
@@ -24,7 +24,7 @@ Both downloads include 39 shaders, six presets and a local poster index. The Win
 
 | Windows | Linux |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/rbloxicraft/JellyfinStudio/main/docs/panel.png" width="370" alt="Windows panel"> | <img src="https://raw.githubusercontent.com/rbloxicraft/JellyfinStudio/main/docs/panel-linux.png" width="370" alt="Linux panel on Ubuntu"> |
+| <img src="docs/panel.png" width="370" alt="Windows panel"> | <img src="docs/panel-linux.png" width="370" alt="Linux panel on Ubuntu"> |
 
 Settings save automatically. To uninstall, close the player and panel, then run the same installer again.
 

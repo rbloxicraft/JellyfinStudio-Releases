@@ -19,7 +19,7 @@ Both downloads include 39 shaders, six presets and a local poster index. The Win
 
 1. Open the desktop player once, then quit it.
 2. **Windows** — Run the installer and select **Installer**. **Linux** — Install `python3-tk` on Debian/Ubuntu or `python3-tkinter` on Fedora. Run `python3 JellyfinStudio-Linux.pyz` without sudo and select your player profile.
-3. On Linux, close any running player and start **Jellyfin + Anime4K** from the applications menu. This uses XWayland on Wayland desktops.
+3. For Flatpak, run the installer on the host. On Linux, close any running player and start **Jellyfin + Anime4K** from the applications menu. This uses XWayland on Wayland desktops.
 4. Play a video and press **F8**. Start with high-quality B and switch to the fast preset if playback stutters. Press **F8** or **Escape** in the panel to hide it. **JellyfinStudio** opens the settings directly on Linux.
 
 | Windows | Linux |
@@ -36,9 +36,21 @@ If two activities appear, disable Jellyfin detection in Discord’s **Registered
 
 ## Compatibility and credits
 
-Tested on Windows x64 and Ubuntu 24.04 with Jellyfin Media Player 1.12.0. Linux F8 was verified on X11 and Weston with XWayland. Native Wayland without XWayland, Flatpak and newer Jellyfin Desktop builds are unverified.
+Tested on Windows x64 and Ubuntu 24.04 with Jellyfin Media Player 1.12.0. Linux F8 was verified on X11 and Weston with XWayland. Jellyfin Desktop Flatpak (`org.jellyfin.JellyfinDesktop`, Flathub build `4793f9c6`) was tested with X11, a synthetic video, live preset changes and fullscreen F8.
+
+### Jellyfin Desktop Flatpak
+
+Run the installer on the host after opening Jellyfin once and closing it. Select the default Flatpak profile and launch **Jellyfin + Anime4K**. The launcher requests X11 for that session only. For native Wayland playback, start **JellyfinStudio** separately to load the filters. Use the panel instead of Ctrl+number shortcuts.
+
+The installer adds a local mpv socket in a private directory for this profile. It preserves any existing IPC configuration by stopping the installation on conflict. Uninstalling removes the added setting. No login service or permanent Flatpak override is installed.
 
 - Linux includes python-xlib 0.33 and six 1.17.0 with their licenses.
+
+F8 and Escape were also tested under Weston with XWayland. On niri, the panel requests focus without changing desktop configuration. This remains unverified on niri.
+
+**Already using a local patch?** Keep the working installation or follow the patch’s rollback instructions first. Avoid running two mpv bridges.
+
+### Credits
 
 - Anime4K by bloc97 (MIT). Poster index derived from [Anime Offline Database](https://github.com/manami-project/anime-offline-database) (ODbL 1.0 and DbCL 1.0). Licenses and a readable index are bundled.
 - Artwork via AniList, MetaHub, MyAnimeList and TVmaze. Icons from Google Material Design Icons and Dashboard Icons. Application ID from [Jellyfin RPC](https://github.com/JustRadical/jellyfin-rpc).

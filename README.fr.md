@@ -38,7 +38,19 @@ Quand vous activez le partage complet, le module utilise la session du lecteur e
 
 ## Compatibilité et crédits
 
-Tests sur Windows x64 et sur Ubuntu 24.04 avec Jellyfin Media Player 1.12.0 sous X11 et XWayland. F8 nécessite X11 ou XWayland sous Linux. Le fonctionnement dépend de la prise en charge des scripts Lua par le lecteur. Les variantes Flatpak et les versions récentes de Jellyfin Desktop n’ont pas toutes été validées.
+Tests sous Windows x64 et Ubuntu 24.04 avec Jellyfin Media Player 1.12.0. Sur Jellyfin Desktop Flatpak (version Flathub `4793f9c6`), la lecture d’une vidéo de test, le changement de profil en direct et F8 en plein écran ont été vérifiés sous X11.
+
+### Jellyfin Desktop Flatpak
+
+Ouvrez une fois le lecteur, quittez-le, puis exécutez l’installateur sur l’hôte. Choisissez le profil Flatpak proposé par défaut et lancez **Jellyfin + Anime4K**. Ce raccourci demande X11 pour cette session uniquement. Avec l’icône d’origine sous Wayland natif, ouvrez aussi **JellyfinStudio** pour charger les filtres. Utilisez le panneau pour choisir un profil, les raccourcis Ctrl + chiffre ne fonctionnent pas avec ce lecteur.
+
+L’installateur ajoute un canal local mpv dans un dossier privé du profil Flatpak. Il s’arrête si un autre canal est déjà configuré. La désinstallation retire le réglage ajouté. Aucun service au démarrage ni dérogation Flatpak permanente n’est ajouté.
+
+F8 et Échap ont aussi été testés sous Weston avec XWayland. Sous niri, le panneau demande le premier plan sans modifier la configuration du bureau. Ce comportement reste à vérifier sous niri.
+
+**Correctif local déjà installé** — Conservez votre installation fonctionnelle ou suivez son guide de retour arrière avant d’installer cette version. Évitez de lancer deux modules de connexion mpv.
+
+### Crédits
 
 - Linux inclut python-xlib 0.33 et six 1.17.0 avec leurs licences.
 - [Anime4K](https://github.com/bloc97/Anime4K) de bloc97, licence MIT.

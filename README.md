@@ -38,6 +38,12 @@ If two activities appear, disable Jellyfin detection in Discord’s **Registered
 
 Tested on Windows x64 and Ubuntu 24.04 with Jellyfin Media Player 1.12.0. Linux F8 was verified on X11 and Weston with XWayland. Jellyfin Desktop Flatpak (`org.jellyfin.JellyfinDesktop`, Flathub build `4793f9c6`) was tested with X11, a synthetic video, live preset changes and fullscreen F8.
 
+### Color stability on Linux
+
+**Préserver les couleurs** is enabled by default. The bundled Anime4K variants limit corrections to brightness to avoid color casts. Turn this option off to compare with the original files.
+
+If colors still fluctuate, click **Sans CNN**. This preset replaces the current chain with three non-neural Anime4K filters, including DoG 2× upscaling when the output size allows it. **Rétablir B HQ** returns to the default preset.
+
 ### Jellyfin Desktop Flatpak
 
 Run the installer on the host after opening Jellyfin once and closing it. Select the default Flatpak profile and launch **Jellyfin + Anime4K**. The launcher requests X11 for that session only. For native Wayland playback, start **JellyfinStudio** separately to load the filters. Use the panel instead of Ctrl+number shortcuts.

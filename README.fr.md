@@ -40,6 +40,12 @@ Quand vous activez le partage complet, le module utilise la session du lecteur e
 
 Tests sous Windows x64 et Ubuntu 24.04 avec Jellyfin Media Player 1.12.0. Sur Jellyfin Desktop Flatpak (version Flathub `4793f9c6`), la lecture d’une vidéo de test, le changement de profil en direct et F8 en plein écran ont été vérifiés sous X11.
 
+### Couleurs sous Linux
+
+**Préserver les couleurs** est activé par défaut. Les variantes des filtres Anime4K limitent les corrections à la luminosité pour éviter les dominantes de couleur. Désactivez cette option pour comparer avec les fichiers d’origine.
+
+Si les couleurs fluctuent encore, cliquez sur **Sans CNN**. Ce profil utilise trois filtres Anime4K sans réseau neuronal, dont un agrandissement DoG ×2 lorsque la taille de sortie le permet. Il remplace la chaîne en cours. Cliquez sur **Rétablir B HQ** pour revenir au profil par défaut.
+
 ### Jellyfin Desktop Flatpak
 
 Ouvrez une fois le lecteur, quittez-le, puis exécutez l’installateur sur l’hôte. Choisissez le profil Flatpak proposé par défaut et lancez **Jellyfin + Anime4K**. Ce raccourci demande X11 pour cette session uniquement. Avec l’icône d’origine sous Wayland natif, ouvrez aussi **JellyfinStudio** pour charger les filtres. Utilisez le panneau pour choisir un profil, les raccourcis Ctrl + chiffre ne fonctionnent pas avec ce lecteur.
